@@ -61,7 +61,7 @@ I was born in Kolkata, India, and soon after, my family moved to [Kalyani](https
 
 Outside of work, my favourite "pastime" is travelling. I love exploring new places, and I often try to find the less touristy ones. I also play chess, I am fascinated by hypnosis, and I am learning the keyboard and the guitar, although I have been quite out of touch with the latter two over the past few years.
 
-**If you wave at me and I don’t wave back…** I’m very short-sighted (high myopia), so I might not recognise you from a distance or notice a wave. If I don’t say hello, chances are I haven’t seen you! Please do come over and say hi -- I’m always happy to chat about almost anything.
+**If you wave at me and I don’t wave back…** I’m very short-sighted (high myopia), so I might not recognise you from a distance or notice a wave. If I don’t say hello, chances are I haven’t seen you! Please do come over and say hi &#45;&#45; I’m always happy to chat about almost anything.
 
 ## Travel and photography
 
