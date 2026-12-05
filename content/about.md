@@ -61,6 +61,8 @@ I was born in Kolkata, India, and soon after, my family moved to [Kalyani](https
 
 Outside of work, my favourite "pastime" is travelling. I love exploring new places, and I often try to find the less touristy ones. I also play chess, I am fascinated by hypnosis, and I am learning the keyboard and the guitar, although I have been quite out of touch with the latter two over the past few years.
 
+**If you wave and I don’t wave back…** I’m very short-sighted (high myopia), so I might not recognise you from a distance or notice a wave. If I don’t say hello, chances are I haven’t seen you! Please do come over and say hi -- I’m always happy to chat about almost anything.
+
 ## Travel and photography
 
 So far, I have visited 17 states in the US and, back home in India, 16 of the 28 states and 3 of the 8 union territories. Conferences and research visits have also taken me to Japan and across eastern Canada. Kyoto remains my favourite place of all. In Japan, I sprinted through Osaka, Kyoto, and Tokyo in just three days. It was an experience in itself, and it was probably only possible because of the incredible reliability of the Shinkansen.
