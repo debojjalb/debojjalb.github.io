@@ -21,6 +21,8 @@ links:
     url: https://twitter.com/debojjalbagchi
 ---
 
+Check out our fast logit-based SUE solver with superlinear convergence [here](https://github.com/spartalab/logit-SUE) ([see accompanying paper](https://doi.org/10.48550/arXiv.2605.21843)). Also, check out our port simulation software on [GitHub](https://github.com/spartalab/port-simulation) ([try a demo here](/uploads/port-replay.html)).
+
 I'm currently a graduate student specializing in Transportation Engineering at the Department of Civil, Architectural, and Environmental Engineering, University of Texas at Austin. My research focuses on traffic assignment, multimodal logistics, and transportation network modeling. I'm particularly interested in applying optimization, simulation, and queueing theory to improve the resilience and efficiency of freight systems and urban mobility.
 
 I am also currently a member of the [Transportation Research Board's Standing Committee on Intermodal Freight and Truck Transportation (AT014)](https://www.mytrb.org/OnlineDirectory/Committee/Details/7365). 
@@ -54,7 +56,9 @@ I am also a strong advocate of open source research and strive to release large-
 
 ## Recent updates
 
-- **Sep 2026.** Our paper on a simulation framework for evaluating port expansion projects is now under review, and MAPS, the port simulation software behind it, is open source. [[Preprint]](https://doi.org/10.2139/ssrn.7447899) [[Try out MAPS]](https://github.com/spartalab/port-simulation)
+- **Dec 2026.** I was selected for the Outstanding Graduate Research Fellowship from UT Austin's Office of Graduate and Postdoctoral Studies for 2027–2028. This university-wide fellowship is awarded to a small group of graduate students each year in recognition of their research accomplishments since joining UT. Very grateful and honored to receive this recognition!
+
+- **Sep 2026.** Our paper on a simulation framework for evaluating port expansion projects is now under review, and MAPS, the port simulation software behind it, is open source. [[Preprint]](https://doi.org/10.2139/ssrn.7447899) [[Try out MAPS]](https://github.com/spartalab/port-simulation) [[See a demo]](/uploads/port-replay.html)
 
 - **May 2026.** Two of our papers on logit-based stochastic user equilibrium are now under review. In the first, we derive error bounds on link flows, link costs, and total system travel time for any feasible solution to the logit-SUE problem. In the second, we analyze the spectrum of the logit mapping to build faster algorithms for logit-SUE. We are also releasing Logit-SUE, a fast solver with several step-size and algorithm options. [[Assignment paper]](https://doi.org/10.48550/arXiv.2605.21843) [[Error bounds paper]](https://ssrn.com/abstract=7677338) [[Try out Logit-SUE]](https://github.com/spartalab/logit-SUE)
 
