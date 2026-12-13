@@ -12,7 +12,7 @@ papers:
       - name: Preprint
         url: https://ssrn.com/abstract=7677338
       - name: Code
-        url: https://github.com/debojjalb/SUE_Bounds
+        url: https://github.com/spartalab/sue-error-bounds
   - title: Spectral Analysis of the Logit Mapping and Implications for Stochastic User Equilibrium Algorithms
     authors: Debojjal Bagchi and Stephen D. Boyles
     year: 2026

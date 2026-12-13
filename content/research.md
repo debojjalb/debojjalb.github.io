@@ -37,7 +37,7 @@ under_review:
     title: Error Bounds for Stochastic User Equilibrium Traffic Assignment
     venue: Under review at Transportation Science
     paper: https://ssrn.com/abstract=7677338
-    code: https://github.com/debojjalb/SUE_Bounds
+    code: https://github.com/spartalab/sue-error-bounds
   - authors: '**Bagchi, D.**†, Bathgate, K.†, Mitchell, K. N., Asborno, M. I., Kress, M. M., and Boyles, S. D.'
     year: 2026
     title: A Simulation Framework for Evaluating Impacts of Expansion Projects on Multimodal Port System Capacity and Resilience
