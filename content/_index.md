@@ -21,11 +21,11 @@ links:
     url: https://twitter.com/debojjalbagchi
 ---
 
-Check out our fast logit-based SUE solver with superlinear convergence [here](https://github.com/spartalab/logit-SUE) ([see accompanying paper](https://doi.org/10.48550/arXiv.2605.21843)). Also, check out our port simulation software on [GitHub](https://github.com/spartalab/port-simulation) ([try a demo here](/uploads/port-replay.html)).
-
 I'm currently a graduate student specializing in Transportation Engineering at the Department of Civil, Architectural, and Environmental Engineering, University of Texas at Austin. My research focuses on traffic assignment, multimodal logistics, and transportation network modeling. I'm particularly interested in applying optimization, simulation, and queueing theory to improve the resilience and efficiency of freight systems and urban mobility.
 
 I am also currently a member of the [Transportation Research Board's Standing Committee on Intermodal Freight and Truck Transportation (AT014)](https://www.mytrb.org/OnlineDirectory/Committee/Details/7365). 
+
+Check out our fast logit-based SUE solver with superlinear convergence [here](https://github.com/spartalab/logit-SUE) ([see accompanying paper](https://doi.org/10.48550/arXiv.2605.21843)). Also, check out our port simulation software on [GitHub](https://github.com/spartalab/port-simulation) ([try a demo here](https://debojjalb.github.io/uploads/port-replay.html)).
 
 ## Research interests
 
