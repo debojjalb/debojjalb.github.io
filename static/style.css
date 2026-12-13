@@ -438,6 +438,13 @@ figcaption {
   border-radius: 8px;
 }
 
+#lightbox-video {
+  display: none;
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+}
+
 /* ==========================================================
    About me page (story, profile cards, diary)
    ========================================================== */

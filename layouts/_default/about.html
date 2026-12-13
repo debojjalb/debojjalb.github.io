@@ -26,6 +26,7 @@
 <div id="lightbox-overlay">
   <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo">&#8249;</button>
   <img id="lightbox-img" src="" alt="">
+  <video id="lightbox-video" controls playsinline></video>
   <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo">&#8250;</button>
 </div>
 
@@ -35,6 +36,7 @@
   (function () {
     var overlay = document.getElementById('lightbox-overlay');
     var img = document.getElementById('lightbox-img');
+    var video = document.getElementById('lightbox-video');
     var photos = [];
     var index = 0;
 
@@ -53,13 +55,30 @@
       });
       overlay.classList.toggle('single', photos.length < 2);
       show(photos.indexOf(target.src));
+      img.style.display = '';
+      video.style.display = 'none';
       overlay.style.display = 'flex';
     }
 
-    function close() { overlay.style.display = 'none'; }
+    function playVideo(src) {
+      photos = [];
+      overlay.classList.add('single');
+      img.style.display = 'none';
+      video.style.display = 'block';
+      video.src = src;
+      overlay.style.display = 'flex';
+      video.play();
+    }
+
+    function close() {
+      video.pause();
+      overlay.style.display = 'none';
+    }
 
     document.addEventListener('click', function (e) {
-      if (e.target.classList.contains('gallery-img')) open(e.target);
+      var link = e.target.closest('a[href$=".mp4"]');
+      if (link) { e.preventDefault(); playVideo(link.href); }
+      else if (e.target.classList.contains('gallery-img')) open(e.target);
       else if (e.target.classList.contains('lightbox-prev')) show(index - 1);
       else if (e.target.classList.contains('lightbox-next')) show(index + 1);
       else if (e.target === overlay) close();
@@ -67,9 +86,10 @@
 
     document.addEventListener('keydown', function (e) {
       if (overlay.style.display !== 'flex') return;
-      if (e.key === 'ArrowLeft') show(index - 1);
+      if (e.key === 'Escape') close();
+      else if (!photos.length) return;
+      else if (e.key === 'ArrowLeft') show(index - 1);
       else if (e.key === 'ArrowRight') show(index + 1);
-      else if (e.key === 'Escape') close();
     });
   })();
 </script>

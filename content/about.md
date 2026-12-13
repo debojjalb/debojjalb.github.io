@@ -65,7 +65,7 @@ Outside of work, my favourite "pastime" is travelling. I love exploring new plac
 
 ## Travel and photography
 
-So far, I have visited 17 states in the US and, back home in India, 16 of the 28 states and 3 of the 8 union territories. Conferences and research visits have also taken me to Japan and across eastern Canada. Kyoto remains my favourite place of all. In Japan, I sprinted through Osaka, Kyoto, and Tokyo in just three days. It was an experience in itself, and it was probably only possible because of the incredible reliability of the Shinkansen.
+So far, I have visited 17 states in the US and, back home in India, 16 states and 3 union territories. Conferences and research visits have also taken me to Japan and across eastern Canada. In Japan, I sprinted through Osaka, Kyoto, and Tokyo in just three days. It was an experience in itself, probably only possible because of the incredible reliability of the Shinkansen. Kyoto remains my favourite place of all.
 
 I photograph most of these trips on an iPhone. I find that a phone camera, with careful attention to angles and a little colour grading afterwards, can produce photographs of remarkable quality. I am particularly drawn to streets, transit systems, waterfronts, and landscapes.
 
@@ -103,11 +103,10 @@ I love conversations about hypnosis, whether it is how it has impacted you or ju
 
 ## Music
 
-I am currently learning to play the guitar and the keyboard. I practise when time allows, and every so often I record a Bengali song I enjoy. A few of my keyboard recordings are below.
+I am currently learning to play the guitar and the keyboard. I practise when time allows, and every so often I record a song I enjoy. A couple of my recordings are below.
 
-- [Bosonto Eshe Geche](https://www.youtube.com/watch?v=boWtt-A6qTU)
-- [Purano Sei Diner Kotha](https://www.youtube.com/watch?v=uqbLpiiSf9M)
-- [Pran Chay Chokkhu Na Chay](https://www.youtube.com/watch?v=M9QqOV-6YJo)
+- [Breathless](/uploads/breathless.mp4) by Shankar Mahadevan (guitar)
+- [Bosonto Eshe Geche](https://www.youtube.com/watch?v=boWtt-A6qTU) by Anupam Roy (keyboard)
 
 ## Notes from the road
 

@@ -5,3 +5,6 @@ resources/
 
 # macOS
 .DS_Store
+
+# Raw videos (too large for GitHub)
+*.mov
