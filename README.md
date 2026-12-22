@@ -8,11 +8,12 @@ content/            page text (edit these)
   research.md         Research: areas, publications, talks
   about.md            About me: personal story and diary (one entry per trip)
   informs.md          INFORMS 2026 talk page (/INFORMS/)
+  maps.md             MAPS port simulation page (/MAPS/)
 layouts/            page templates (HTML)
   index.html          Home
   404.html            "Page not found"
   _default/           baseof.html (shared header, navigation, footer),
-                      research.html, about.html, informs.html
+                      research.html, about.html, informs.html, maps.html
 static/             copied to the site as-is
   images/             profile photo and travel/<trip folder>/ photos
   uploads/            CV and thesis PDFs
