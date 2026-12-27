@@ -1,8 +1,8 @@
 ---
 title: INFORMS 2026
 layout: informs
-url: /INFORMS/
-description: Papers, code, and contact information from Debojjal Bagchi's INFORMS 2026 talk on stochastic user equilibrium.
+url: /SUE/
+description: Papers, code, and contact information from Debojjal Bagchi's talks on stochastic user equilibrium.
 
 papers:
   - title: Error Bounds for Stochastic User Equilibrium Traffic Assignment
@@ -23,4 +23,4 @@ papers:
         url: https://github.com/spartalab/logit-SUE
 ---
 
-Thank you for your interest in my work on stochastic user equilibrium (SUE). Here are the papers and code related to the talk. I'd be happy to hear your questions, thoughts, or ideas for collaboration.
+Thank you for your interest in my work on stochastic user equilibrium (SUE). Here are the papers and code related to my work in SUE. I'd be happy to hear your questions, thoughts, or ideas for collaboration.
