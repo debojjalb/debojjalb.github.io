@@ -1,7 +1,11 @@
 ---
-title: INFORMS 2026
+title: Stochastic User Equilibrium
 layout: informs
 url: /SUE/
+
+# The INFORMS QR code address (/INFORMS/) keeps working and forwards here
+aliases: [/INFORMS/]
+
 description: Papers, code, and contact information from Debojjal Bagchi's talks on stochastic user equilibrium.
 
 papers:
